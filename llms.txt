@@ -1,0 +1,99 @@
+# Software Handbook
+
+> A handbook about Software Engineering, Data and AI
+
+A comprehensive collection of notes about Software Engineering, Data Science, and Artificial Intelligence.
+
+
+## Software Engineering
+
+- [Overview](https://locchh.github.io/chbook/software/index.md)
+- [Data Structures & Algorithms](https://locchh.github.io/chbook/software/foundations/algorithms/index.md)
+- [Concurrency](https://locchh.github.io/chbook/software/foundations/concurrency/index.md)
+- [Debugging](https://locchh.github.io/chbook/software/foundations/debugging/index.md)
+- [Error Handling](https://locchh.github.io/chbook/software/foundations/error_handling/index.md)
+- [Fundamentals](https://locchh.github.io/chbook/software/foundations/fundamentals/index.md)
+- [Styles](https://locchh.github.io/chbook/software/foundations/styles/index.md)
+- [Architecture](https://locchh.github.io/chbook/software/design/architecture/index.md)
+- [Design Principles](https://locchh.github.io/chbook/software/design/principles/index.md)
+- [System Design Notes](https://locchh.github.io/chbook/software/design/system_design/index.md)
+- [Tech Stacks](https://locchh.github.io/chbook/software/design/tech_stacks/index.md)
+- [APIs](https://locchh.github.io/chbook/software/systems/apis/index.md)
+- [Networking](https://locchh.github.io/chbook/software/systems/networking/index.md)
+- [Security](https://locchh.github.io/chbook/software/systems/security/index.md)
+- [Code Review](https://locchh.github.io/chbook/software/process/code_review/index.md)
+- [Delivery & Productivity Metrics](https://locchh.github.io/chbook/software/process/delivery_metrics/index.md)
+- [Git: Merge vs Rebase](https://locchh.github.io/chbook/software/process/git/index.md)
+- [Lifecycle](https://locchh.github.io/chbook/software/process/lifecycle/index.md)
+- [Philosophies & Methodologies](https://locchh.github.io/chbook/software/process/methodologies/index.md)
+- [SDLC Documents & Templates](https://locchh.github.io/chbook/software/process/sdlc_documents/index.md)
+- [Work Items & Templates](https://locchh.github.io/chbook/software/process/work_items/index.md)
+- [Becoming Senior](https://locchh.github.io/chbook/software/career/becoming_senior/index.md)
+- [Architecture Books](https://locchh.github.io/chbook/software/career/books/index.md)
+- [Posts](https://locchh.github.io/chbook/software/career/posts/index.md)
+- [Senior Curriculum](https://locchh.github.io/chbook/software/career/senior_curriculum/index.md)
+- [Study Guide](https://locchh.github.io/chbook/software/career/study_guide/index.md)
+- [CI/CD Platforms](https://locchh.github.io/chbook/software/tool_tip/cicd/index.md)
+- [Documentation Site Generators](https://locchh.github.io/chbook/software/tool_tip/docs_site_generators/index.md)
+- [Frontend Toolchain](https://locchh.github.io/chbook/software/tool_tip/frontend_tools/index.md)
+- [Linux Commands](https://locchh.github.io/chbook/software/tool_tip/linux_commands/index.md)
+- [Machine Setup](https://locchh.github.io/chbook/software/tool_tip/machine_setup/index.md)
+- [Running a Server](https://locchh.github.io/chbook/software/tool_tip/server_operations/index.md)
+- [Tips](https://locchh.github.io/chbook/software/tool_tip/tips/index.md)
+- [tmux Cheatsheet](https://locchh.github.io/chbook/software/tool_tip/tmux/index.md)
+- [Tools](https://locchh.github.io/chbook/software/tool_tip/tools/index.md)
+- [Terms](https://locchh.github.io/chbook/software/terms/index.md)
+
+## Data Science
+
+- [Overview](https://locchh.github.io/chbook/data/index.md)
+- [Data Analytics](https://locchh.github.io/chbook/data/basics/analytics/index.md)
+- [Big Data](https://locchh.github.io/chbook/data/basics/big_data/index.md)
+- [Data Engineering](https://locchh.github.io/chbook/data/basics/data_engineering/index.md)
+- [Data Governance & Management](https://locchh.github.io/chbook/data/basics/data_governance/index.md)
+- [Data Modelling & Architecture](https://locchh.github.io/chbook/data/basics/data_modeling/index.md)
+- [Data Quality & Cleansing](https://locchh.github.io/chbook/data/basics/data_quality/index.md)
+- [Data Classification & Security](https://locchh.github.io/chbook/data/basics/data_security/index.md)
+- [Databases](https://locchh.github.io/chbook/data/basics/databases/index.md)
+- [Introduction to Data](https://locchh.github.io/chbook/data/basics/introduction_to_data/index.md)
+- [Posts](https://locchh.github.io/chbook/data/basics/posts/index.md)
+- [Data Visualization](https://locchh.github.io/chbook/data/basics/visualization/index.md)
+
+## Artificial Intelligence
+
+- [Overview](https://locchh.github.io/chbook/ai/index.md)
+- [Concepts](https://locchh.github.io/chbook/ai/basics/concepts/index.md)
+- [The LLM Landscape](https://locchh.github.io/chbook/ai/basics/landscape/index.md)
+- [Posts](https://locchh.github.io/chbook/ai/basics/posts/index.md)
+- [The AI Engineering Skills Map](https://locchh.github.io/chbook/ai/basics/skills_map/index.md)
+- [Spec-Driven Development](https://locchh.github.io/chbook/ai/tool_tip/spec_driven_development/index.md)
+- [Tools](https://locchh.github.io/chbook/ai/tool_tip/tools/index.md)
+- [Overview](https://locchh.github.io/chbook/ai/tool_tip/claude_code/index.md)
+- [1. Manage Context](https://locchh.github.io/chbook/ai/tool_tip/claude_code/context/index.md)
+- [Keeping Up](https://locchh.github.io/chbook/ai/tool_tip/claude_code/ecosystem/index.md)
+- [The Harness](https://locchh.github.io/chbook/ai/tool_tip/claude_code/harness/index.md)
+- [6. Reach Outside the Repo](https://locchh.github.io/chbook/ai/tool_tip/claude_code/integrations/index.md)
+- [3. Close the Loop](https://locchh.github.io/chbook/ai/tool_tip/claude_code/loops/index.md)
+- [5. Multiple Agents](https://locchh.github.io/chbook/ai/tool_tip/claude_code/multi_agent/index.md)
+- [2. Plan vs. Execute](https://locchh.github.io/chbook/ai/tool_tip/claude_code/permissions/index.md)
+- [4.1 The Ralph Loop](https://locchh.github.io/chbook/ai/tool_tip/claude_code/ralph_loop/index.md)
+- [Reference](https://locchh.github.io/chbook/ai/tool_tip/claude_code/reference/index.md)
+- [7. Avoid the Sharp Edges](https://locchh.github.io/chbook/ai/tool_tip/claude_code/sharp_edges/index.md)
+- [4. Skills and Plugins](https://locchh.github.io/chbook/ai/tool_tip/claude_code/skills/index.md)
+- [Overview](https://locchh.github.io/chbook/ai/tool_tip/codex/index.md)
+- [1. Manage Context](https://locchh.github.io/chbook/ai/tool_tip/codex/context/index.md)
+- [Coming from Claude Code](https://locchh.github.io/chbook/ai/tool_tip/codex/from_claude_code/index.md)
+- [The Harness](https://locchh.github.io/chbook/ai/tool_tip/codex/harness/index.md)
+- [6. Reach Outside the Repo](https://locchh.github.io/chbook/ai/tool_tip/codex/integrations/index.md)
+- [3. Close the Loop](https://locchh.github.io/chbook/ai/tool_tip/codex/loops/index.md)
+- [5. Multiple Agents](https://locchh.github.io/chbook/ai/tool_tip/codex/multi_agent/index.md)
+- [2. Plan vs. Execute](https://locchh.github.io/chbook/ai/tool_tip/codex/permissions/index.md)
+- [Reference](https://locchh.github.io/chbook/ai/tool_tip/codex/reference/index.md)
+- [7. Avoid the Sharp Edges](https://locchh.github.io/chbook/ai/tool_tip/codex/sharp_edges/index.md)
+- [4. Skills and Plugins](https://locchh.github.io/chbook/ai/tool_tip/codex/skills/index.md)
+
+## Reference
+
+- [Home](https://locchh.github.io/chbook/index.md)
+- [About](https://locchh.github.io/chbook/about/index.md)
+
